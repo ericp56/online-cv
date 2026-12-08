@@ -1,31 +1,27 @@
-#
-# Be aware that even a small syntax error here can lead to failures in output.
-#
-
 sidebar:
-    about: True # set to False or comment line if you want to remove the "how to use?" in the sidebar
-    education: True # set to False if you want education in main section instead of in sidebar
+    about: True
+    education: True
 
     # Profile information
     name: Eric Phetteplace
     tagline: Full Stack Contact Center Programmer
-    avatar: profile.png  #place a 100x100 picture inside /assets/images/ folder and provide the name of the file below
+    avatar: profile.png
 
     # Sidebar links
     email: ericp@nextivr.com
     phone: (919) 410-6398
     citizenship:
-    website: www.nextivr.com #do not add http://
+    website: www.nextivr.com
     linkedin: ericphetteplace
     xing: 
     github: ericp56
-    telegram: # add your nickname without '@' sign
+    telegram:
     gitlab:
     bitbucket:
     twitter:
-    stack-overflow: # Number/Username, e.g. 123456/alandoe
+    stack-overflow:
     codewars:
-    goodreads: # Number-Username, e.g. 123456-alandoe
+    goodreads:
     pdf:
 
     languages:
@@ -45,113 +41,112 @@ sidebar:
 career-profile:
     title: Career Profile
     summary: |
-      I am a full-stack IVR developer working with IVR platform partners and resellers. I specialize in platform replacements and greenfield implementations.
+      Independent contractor available for 1099 engagements supporting enterprise contact-center teams. I design and build full-stack contact-center applications and integrations that sit alongside or on top of platforms such as Amazon Connect, Avaya, and Twilio. Recent work has focused on large-scale modernization programs and generative-AI conversational agents that replace or augment legacy voice systems. I collaborate directly with product owners, architects, and Agile squads to deliver production solutions that improve routing, self-service, and customer experience at scale.
+
 education:
     - degree: B.S. in Management of Information Systems
       university: Babson College
       time: 1993
+
 experiences:
+    - role: LLM Application Engineer
+      time: 2026 - Present
+      company: Fortune 500 Insurance Company
+      details: |
+        Member of the team bringing conversational AI into the contact center. Using GitHub Copilot, Amazon Bedrock, Python, and TypeScript, automated the quoting process for prospective customers, reducing manual steps and enabling faster, consistent responses.
+
+    - role: LLM Application Engineer
+      time: 2025 - 2026
+      company: Fortune 500 Telecommunications Company
+      details: |
+        Helped replace legacy voice and speech systems with generative AI conversational agents. Designed system prompts and state-machine dialog flows in Python on top of OpenAI models, then integrated backend APIs to deliver production customer-facing voice applications.
+
+    - role: Application Developer
+      time: 2021 - 2026
+      company: Fortune 500 Insurance Company
+      details: |
+        Core member of the contact-center modernization team that migrated customers to Amazon Connect, Twilio, and AWS. Designed and delivered the enterprise call-flow and routing databases, APIs, and real-time voice applications that handle millions of calls per week, enabling the multi-year platform transition. Collaborated daily with product owners, solutions architects, and multiple Agile squads.
+
+    - role: Application Developer
+      time: 2019 - 2021
+      company: Fortune 500 Insurance Company
+      details: |
+        Joined an Agile contact-center team to reduce technical debt. Designed and developed full-stack features for contact-center applications using Avaya Orchestration Designer, Nuance ASR, Tomcat, and Spring Boot. Built and deployed serverless AWS applications with Node.js Lambda functions that enforced real-time business rules inside the enterprise contact-center platform.
+
     - role: Senior Software Engineer
       time: 2017 - Present
       company: Waterfield Technologies
       details: |
-        As a software engineer at Waterfield I have worked on a variety of projects, from maintaining and upgrading existing applications to developing modern cloud solutions.
+        Delivered a range of contact-center and cloud solutions, from application maintenance and upgrades to modern serverless and full-stack builds.
+
     - role: Senior Consultant
       time: 2016 - Present
       company: InfinityCTI
       details: |
-        As a consultant for Infinity, I work with the customer-facing teams to design, develop and deliver Avaya solutions. I specialize in developing custom applications using Avaya Aura Experience Portal and Avaya Aura Orchestration Designer.
+        Designed and developed custom contact-center applications, primarily on Avaya Aura Experience Portal and Orchestration Designer, working with customer-facing teams.
+
     - role: Senior Software Engineer
       time: 2015 - Present
       company: Swampfox Technologies
       details: |
-        As a consultant for Swampfox, Inc. I work with the customer-facing teams to design, develop and deliver Avaya solutions.
+        Supported design, development, and delivery of Avaya-based contact-center solutions.
+
     - role: Senior Consultant
       time: 2005 - Present
       company: Integrated Voice Solutions
       details: |
-        As a consultant for IVS, I develop, deliver and maintain Alvaria solutions for premise and hosted IVR customers.
+        Developed, delivered, and maintained Alvaria (Aspect) solutions for premise and hosted contact-center customers.
 
 projects:
     title: Projects
     intro: >
-      Here are types of projects I have recently completed.
+      Selected examples of recent contact-center application and modernization work.
 
     assignments:
-      - title: Serverless Systems
+      - title: Contact-Center Modernization & Routing
         link: "#"
-        tagline: "Develop, deploy and support Amazon AWS solutions."
+        tagline: "Designed call-flow and routing databases, APIs, and real-time voice applications that supported migration of a large enterprise contact center to Amazon Connect + Twilio and handled millions of calls per week."
 
-      - title: Custom IVR Applications
+      - title: Generative AI Conversational Agents
         link: "#"
-        tagline: "Design, develop, deploy and support web and IVR user interfaces. Develop database schemas and web services."
+        tagline: "Built production voice applications using Python, system prompts, and state-machine dialog flows on OpenAI models (and Amazon Bedrock), replacing legacy voice/speech systems and automating processes such as quoting."
 
-      - title: Platform Forklift
+      - title: Serverless Contact-Center Rules & Integrations
         link: "#"
-        tagline: "Reverse engineer UNIX IVR binary files. Design, develop and deploy the new solution on a modern IVR platform."
+        tagline: "Developed AWS Lambda (Node.js) functions and full-stack features that enforced real-time business rules and extended contact-center platforms."
 
-      - title: IVR FAX-Back System
+      - title: Multi-Channel Surveys & Self-Service
         link: "#"
-        tagline: "Code a dynamic alphanumeric SRGS grammar generator for recognizing account IDs. Code XSLT to build complex HTML layout of a FAX. Code an HTML-to-TIFF fax image generator."
+        tagline: "Designed and deployed HIPAA-compliant inbound/outbound survey experiences rendered as voice, text, or mobile web."
 
-      - title: Outbound Calling
+      - title: Platform Extensions & Tooling
         link: "#"
-        tagline: "Code CCXML to create an enhanced calling experience and maximize answering machine detection. Maintain SIP trunking with carriers."
+        tagline: "Created custom Java components, Avaya POM processors, CI pipelines, and supporting services that extended platform capabilities and improved deployment reliability."
 
-      - title: Medical Surveys
+      - title: Custom Contact-Center Applications
         link: "#"
-        tagline: "Design, develop and deploy HIPAA-compliant inbound and outbound surveys. Support dynamic JSON surveys definitions and render as either IVR, text or a mobile web app."
-
-      - title: Platform Extensions
-        link: "#"
-        tagline: "Code Avaya POM Processors. Code Aspect CXServer messaging agents. Code custom Java components to extend IVR functionality. Code Continuous Integration tools for automating deployment and testing."
-
-      - title: Support Services
-        link: "#"
-        tagline: "Mentoring and training. Code reviews. Identifying and resolving production issues."
-
-      - title: Contact Center Applications
-        link: "#"
-        tagline: "Work with contact center teams to design, develop and deploy custom applications that integrate with call routing and other backend systems."
+        tagline: "Worked with contact-center teams to design, develop, and support applications that integrate with call routing, databases, and backend systems."
 
 skills:
-    title: Skills &amp; Proficiency
+    title: Core Capabilities
 
     toolset:
-      - name: Amazon AWS
-        level: 85%
-
-      - name: Twilio
-        level: 60%
-
-      - name: Docker, Kubernetes
-        level: 60%
-
-      - name: Aspect(Voxeo) Prophecy and CXP
-        level: 99%
-
-      - name: Avaya AOD, POM and AES
-        level: 99%
-
-      - name: Cisco, Microsoft, SAP
-        level: 70%
-
-      - name: VoiceXML, SRGS, CCXML, SIP
-        level: 95%
-
-      - name: Java, JEE, .NET
+      - name: Contact Center Platforms & Voice
         level: 90%
 
-      - name: Tomcat, IIS
+      - name: Generative AI & Conversational Agents
         level: 90%
 
-      - name: HTML & CSS
-        level: 85%
-
-      - name: MSSQL, Oracle and Postgres
+      - name: Cloud & Serverless
         level: 90%
-        
-      - name: Linux, Windows
+
+      - name: Full-Stack Application Development
+        level: 90%
+
+      - name: Data & Integration
+        level: 90%
+
+      - name: Delivery Practices
         level: 90%
 
 footer: >
