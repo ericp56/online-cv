@@ -132,22 +132,22 @@ skills:
 
     toolset:
       - name: Contact Center Platforms & Voice
-        # Amazon Connect, Avaya (AOD/POM/AES/Experience Portal), Twilio, Alvaria/Aspect
+        level: 90%
 
       - name: Generative AI & Conversational Agents
-        # Python, system prompts, state-machine dialog flows, OpenAI, Amazon Bedrock
+        level: 90%
 
       - name: Cloud & Serverless
-        # AWS (Lambda, Bedrock, related services), Node.js, Docker
+        level: 90%
 
       - name: Full-Stack Application Development
-        # Java/Spring Boot, TypeScript, REST APIs, Tomcat
+        level: 90%
 
       - name: Data & Integration
-        # Call-flow/routing databases, MSSQL/Oracle/Postgres, JSON, backend API integration
+        level: 90%
 
       - name: Delivery Practices
-        # Agile collaboration, CI/CD, production support, HIPAA-aware design
+        level: 90%
 
 footer: >
     Designed by <a href="http://themes.3rdwavemedia.com" target="_blank" rel="nofollow">Xiaoying Riley</a> - <a target="_blank" href="https://www.youtube.com/watch?v=Jnmj1dXDbNk">How to use?</a>
